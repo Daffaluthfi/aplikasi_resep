@@ -1,0 +1,47 @@
+name: aplikasi_resep
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 3.35.5
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  image_picker: ^1.2.2
+  shared_preferences: ^2.0.15
+  url_launcher: ^6.1.7
+  cupertino_icons: ^1.0.8
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/Ayam_goreng_Crispy.jpg
+    - assets/images/Logo_CookNote.png
+    - assets/images/Es_teh_Manis.jpg
+    - assets/images/Mie_goreng.jpg
+    - assets/images/Nasi_goreng.jpg
+    - assets/images/Sate_Ayam_Madura.jpg
+    - assets/images/Foto_Profile.jpg
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/Logo_CookNote.png"
+
+#drat run flutter_launcher_icons
